@@ -1,0 +1,3 @@
+# Placeholder for TFLite model
+# Place your trained Set card detection model here as: set_card_detector.tflite
+# The model should detect and classify Set cards with their 4 attributes.
